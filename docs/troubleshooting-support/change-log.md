@@ -8,6 +8,67 @@ description: "Stay updated with the latest improvements, new features, bug fixes
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in WP Social Ninja.
 
 
+## WP Social Ninja v4.5.2
+*Released on November 27, 2026*
+
+::: code-group
+
+```md [🔧 Improvements]
+• Improved Instagram feeds to show posts right away while optimized images are still being saved
+• Improved Instagram feeds to load smaller images for small tiles, so pages load faster
+• Improved new installs to save optimized images as WebP when the server supports it
+• Improved keyboard navigation in feed popups
+• Improved sliders to respect the visitor's "reduce motion" setting
+```
+
+```md [🐛 Bug fixes]
+• Fixed feeds flashing white for a moment when the page loads
+• Fixed optimized images being deleted on the first Advanced Settings save
+• Fixed Instagram author photos not showing until the page was reloaded
+• Fixed Instagram carousel videos in the popup having no play controls
+• Fixed Instagram masonry layouts jumping while images load
+• Fixed feed popups breaking click actions added by other plugins
+• Fixed "Read More" cutting off words in review previews in the editor
+• Fixed QR code downloads not working (Pro)
+• Fixed issues identified during the internal security audit
+```
+
+:::
+
+
+## WP Social Ninja v4.5.1
+*Released on November 20, 2026*
+
+::: code-group
+
+```md [🆕 New Features]
+• Added a "Show Only These Posts" filter for Facebook feeds. Paste post, video or reel links or IDs to show only those posts (Pro)
+• Added System Admin Tools to the settings, with Cron Job Monitor, Connected Platforms, Database Health and Data Cleanup pages
+```
+
+```md [🔧 Improvements]
+• Improved Instagram, Facebook, YouTube and TikTok sliders to show posts on first load, before the carousel starts
+• Improved the TikTok Masonry preview in the template editor to stagger tile heights, so it no longer looks the same as Grid
+• Improved Facebook video playlist feeds to explain when Facebook refuses a playlist and what to use instead
+• Improved the Instagram hashtag help text to explain Instagram's Most Popular hashtag changes from February 16, 2027
+• Improved admin lists to keep filters, search and page after a reload, and let edit links open in a new tab
+• Updated the core framework
+```
+
+```md [🐛 Bug fixes]
+• Fixed the Facebook feed editor showing "Source Invalid" for pages that are connected
+• Fixed the Facebook feed editor preview crashing after switching between Masonry and Overlay Card
+• Fixed the Fluent Forms chat widget overflowing the screen, and its only icon disappearing in the icons layout
+• Fixed the Instagram header showing a placeholder avatar on fresh installs
+• Fixed the template editor moving when the WP admin menu is taller than the page
+• Fixed editor and admin inputs that stopped responding after the Vue 3 update
+• Fixed WP Rocket script deferral when WordPress runs in a subdirectory or uses a custom plugins folder
+• Fixed issues identified during the internal security audit
+```
+
+:::
+
+
 ## WP Social Ninja v4.5.0
 *Released on November 11, 2026*
 
